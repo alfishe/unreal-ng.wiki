@@ -82,6 +82,7 @@ This roadmap outlines the major phases and features planned for the emulator.
 *   **Instance Synchronization:**
     *   [ ] Synchronize instances with cycle-accurate precision (e.g., for video walls).
 *   **Automation & Scripting:**
+    *   [x] CLI via telnet.
     *   [ ] Lua 5.4.7 integration.
     *   [ ] Python 3 integration.
     *   [ ] REST API.
