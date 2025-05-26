@@ -7,7 +7,7 @@ This document outlines the development roadmap and TODO list for the ZX-Spectrum
 *   **Core Emulation:**
     *   [x] Basic emulation for 48k, 128k, Pentagon 128k, and 512k models.
 *   **Sound Emulation:**
-    *   [x] AY8910/12 sound chip emulation, including Turbosound support.
+    *   [x] AY8910/12 sound chip emulation, including Turbosound support (high-quality sound rendering via ayumi DSP + DC rejection filter)
 
 ## Near-Term Goals / Finishing Up (Unfinished Features)
 
