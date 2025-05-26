@@ -18,7 +18,10 @@ These are features currently in development and nearing completion.
     *   [ ] Implement "force interrupt" functionality.
 *   **Disk Image Support (TRD, SCL):**
     *   [x] Read-only support for TRD and SCL disk images.
-    *   (Write support is a future TODO, see below)
+    *   [ ] Write support for TRD and SCL
+    *   [ ] Read support for FDI / UDI
+    *   [ ] Write support for FDI / UDI
+    *   [ ] Read support for .scp (flux transition) format. No write planned.
 *   **Tape Emulation:**
     *   [x] Read-only support for tape images.
     *   [ ] Implement tape write functionality.
